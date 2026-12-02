@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.1.8/css/dataTables.dataTables.min.css">
+    <link rel="stylesheet" href="css/global.css">
+    <title>Fornecedores - Stoke</title>
+</head>
+<body data-pagina="fornecedores">
+
+    <div class="layout">
+        <main class="conteudo">
+            <div class="titulo">
+                <div>
+                    <h1>Fornecedores</h1>
+                    <p>Cadastre e consulte os fornecedores dos produtos</p>
+                </div>
+                <div class="botoes">
+                    <a href="manuseioFornecedores.html" class="btn-escuro">+ Novo fornecedor</a>
+                </div>
+            </div>
+
+            <form class="filtros" id="filtros">
+                <input type="search" id="busca" placeholder="🔍 Buscar por nome ou CNPJ">
+                <select id="filtro-status">
+                    <option value="">Status</option>
+                    <option>Ativo</option>
+                    <option>Inativo</option>
+                </select>
+                <select id="filtro-cidade">
+                    <option value="">Cidade</option>
+                </select>
+            </form>
+
+            <div class="caixa tabela">
+                <table id="tabela-fornecedores">
+                    <thead>
+                        <tr><th>Fornecedor</th><th>CNPJ</th><th>Contato</th><th>Telefone</th><th>E-mail</th><th>Status</th><th>Ações</th></tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/2.1.8/js/dataTables.min.js"></script>
+    <script src="js/dados.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/tema.js"></script>
+    <script src="js/fornecedores.js"></script>
+</body>
+</html>

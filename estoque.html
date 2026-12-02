@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.1.8/css/dataTables.dataTables.min.css">
+    <link rel="stylesheet" href="css/global.css">
+    <title>Estoque - Stoke</title>
+</head>
+<body data-pagina="estoque">
+
+    <div class="layout">
+        <main class="conteudo">
+            <div class="titulo">
+                <div>
+                    <h1>Estoque</h1>
+                    <p>Consulte, cadastre, edite e exclua os produtos do estoque</p>
+                </div>
+                <div class="botoes">
+                    <a href="manuseioEstoque.html" class="btn-escuro">+ Novo item</a>
+                </div>
+            </div>
+
+            <form class="filtros" id="filtros">
+                <input type="search" id="busca" placeholder="🔍 Buscar por nome ou código">
+                <select id="filtro-categoria">
+                    <option value="">Categoria</option>
+                    <option>Hardware</option>
+                    <option>Periféricos</option>
+                    <option>Redes</option>
+                </select>
+                <select id="filtro-status">
+                    <option value="">Status</option>
+                    <option>Normal</option>
+                    <option>Baixo</option>
+                    <option>Sem estoque</option>
+                </select>
+                <select id="filtro-fornecedor">
+                    <option value="">Fornecedor</option>
+                </select>
+            </form>
+
+            <div class="caixa tabela">
+                <table id="tabela-estoque">
+                    <thead>
+                        <tr><th>Código</th><th>Produto</th><th>Categoria</th><th>Qtd.</th><th>Mínimo</th><th>Fornecedor</th><th>Status</th><th>Ações</th></tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/2.1.8/js/dataTables.min.js"></script>
+    <script src="js/dados.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/tema.js"></script>
+    <script src="js/estoque.js"></script>
+</body>
+</html>

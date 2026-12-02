@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.1.8/css/dataTables.dataTables.min.css">
+    <link rel="stylesheet" href="css/global.css">
+    <title>Relatórios - Stoke</title>
+</head>
+<body data-pagina="relatorio">
+
+    <div class="layout">
+        <main class="conteudo">
+            <div class="titulo">
+                <div>
+                    <h1>Relatórios</h1>
+                    <p>Gere relatórios de movimentação e exporte em PDF</p>
+                </div>
+                <button type="button" class="btn-claro" id="exportar-pdf">Exportar PDF</button>
+            </div>
+
+            <form class="busca caixa">
+                <label>
+                    Período
+                    <div class="campo-periodo">
+                        <input type="date" name="data-inicio" value="2026-11-01" aria-label="Data inicial">
+                        <input type="date" name="data-fim" value="2026-11-30" aria-label="Data final">
+                    </div>
+                </label>
+
+                <label>
+                    Tipo de relatório
+                    <select name="tipo">
+                        <option value="movimentacao">Movimentação</option>
+                        <option value="entradas">Entradas</option>
+                        <option value="saidas">Saídas</option>
+                    </select>
+                </label>
+
+                <label>
+                    Categoria
+                    <select name="categoria">
+                        <option value="todas">Todas</option>
+                        <option>Hardware</option>
+                        <option>Periféricos</option>
+                        <option>Redes</option>
+                    </select>
+                </label>
+
+                <label>
+                    Fornecedor
+                    <select name="fornecedor">
+                        <option value="todos">Todos</option>
+                        <option>TechSul Distribuidora</option>
+                        <option>NetLink Redes</option>
+                        <option>PeriShop Periféricos</option>
+                    </select>
+                </label>
+
+                <button type="submit" class="btn-escuro">Gerar relatório</button>
+            </form>
+
+            <div class="cards" id="resumo">
+                <div class="caixa"><p>Entradas no período</p><strong>1.320 un.</strong></div>
+                <div class="caixa"><p>Saídas no período</p><strong>1.054 un.</strong></div>
+                <div class="caixa"><p>Saldo</p><strong>+266 un.</strong></div>
+                <div class="caixa"><p>Itens movimentados</p><strong>87</strong></div>
+            </div>
+
+            <div class="caixa tabela">
+                <table id="tabela-relatorio">
+                    <thead>
+                        <tr><th>Data</th><th>Produto</th><th>Tipo</th><th>Quantidade</th><th>Usuário</th><th>Observação</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>28/11/2026</td><td>Memória RAM DDR4 8GB</td><td><span class="tag">Saída</span></td><td>4</td><td>Leonardo Stribel</td><td>Upgrade PCs do financeiro</td></tr>
+                        <tr><td>27/11/2026</td><td>Cabo de rede Cat6 (m)</td><td><span class="tag">Entrada</span></td><td>200</td><td>Mikhael Gollnick</td><td>NF 4512</td></tr>
+                        <tr><td>26/11/2026</td><td>Mouse óptico USB</td><td><span class="tag">Saída</span></td><td>10</td><td>Leonardo Stribel</td><td>Troca no suporte técnico</td></tr>
+                        <tr><td>25/11/2026</td><td>Memória RAM DDR4 8GB</td><td><span class="tag">Entrada</span></td><td>10</td><td>Mikhael Gollnick</td><td>NF 4498</td></tr>
+                        <tr><td>24/11/2026</td><td>Teclado USB ABNT2</td><td><span class="tag">Entrada</span></td><td>30</td><td>Mikhael Gollnick</td><td>NF 4490</td></tr>
+                        <tr><td>22/11/2026</td><td>Switch 8 portas Gigabit</td><td><span class="tag">Saída</span></td><td>3</td><td>Leonardo Stribel</td><td>Rede do 2º andar</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/2.1.8/js/dataTables.min.js"></script>
+    <script src="js/dados.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/tema.js"></script>
+    <script src="js/relatorio.js"></script>
+</body>
+</html>

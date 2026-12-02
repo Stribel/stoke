@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/formulario.css">
+    <title>Criar/Editar Item - Stoke</title>
+</head>
+<body data-pagina="estoque">
+
+    <div class="layout">
+        <main class="conteudo">
+
+            <div>
+                <h1>Estoque</h1>
+                <p class="caminho" id="caminho">Estoque / Novo item</p>
+            </div>
+
+            <div class="abas">
+                <a href="manuseioEstoque.html" id="aba-criar">+ Criar novo item</a>
+                <span id="aba-editar">Editar item</span>
+            </div>
+
+            <div class="area-form">
+
+                <form class="formulario caixa" id="formulario">
+
+                    <h3>Dados do item</h3>
+
+                    <div class="campo">
+                        <label for="nome">Nome do produto</label>
+                        <input type="text" id="nome" placeholder="Memória RAM DDR4 8GB" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="codigo">Código / SKU</label>
+                        <input type="text" id="codigo" placeholder="P-0001" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="categoria">Categoria</label>
+                        <select id="categoria">
+                            <option>Hardware</option>
+                            <option>Periféricos</option>
+                            <option>Redes</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="fornecedor">Fornecedor</label>
+                        <select id="fornecedor"></select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="quantidade">Quantidade atual</label>
+                        <input type="number" id="quantidade" min="0" placeholder="8" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="minimo">Estoque mínimo</label>
+                        <input type="number" id="minimo" min="0" placeholder="50" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="preco">Preço de custo (R$)</label>
+                        <input type="number" id="preco" min="0" step="0.01" placeholder="159,90" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="localizacao">Localização</label>
+                        <input type="text" id="localizacao" placeholder="Prateleira A3">
+                    </div>
+
+                    <div class="campo inteiro">
+                        <label for="descricao">Descrição</label>
+                        <input type="text" id="descricao" placeholder="Memória 3200MHz para desktop...">
+                    </div>
+
+                    <p class="mensagem" id="mensagem"></p>
+
+                    <button type="button" class="link-perigo" id="excluir">Excluir item</button>
+                    <a href="estoque.html" class="btn-claro">Cancelar</a>
+                    <input type="submit" class="btn-escuro" value="Salvar alterações">
+
+                </form>
+
+                <aside class="historico caixa" id="historico">
+                    <h3>Histórico do item</h3>
+                    <ul>
+                        <li><p><strong>Saída · -12 un.</strong><small>28/11/2026 por Leonardo</small></p><span>Saída</span></li>
+                        <li><p><strong>Entrada · +40 un.</strong><small>25/11/2026 por Mikhael</small></p><span>Entrada</span></li>
+                        <li><p><strong>Saída · -30 un.</strong><small>20/11/2026 por Leonardo</small></p><span>Saída</span></li>
+                        <li><p><strong>Ajuste · -2 un.</strong><small>14/11/2026 por Admin</small></p><span>Ajuste</span></li>
+                        <li><p><strong>Entrada · +50 un.</strong><small>10/11/2026 por Mikhael</small></p><span>Entrada</span></li>
+                    </ul>
+                </aside>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/tema.js"></script>
+    <script src="js/manuseioEstoque.js"></script>
+</body>
+</html>

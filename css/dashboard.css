@@ -1,0 +1,93 @@
+.painel {
+    display: flex;
+    gap: 16px;
+}
+
+.painel section,
+.painel aside {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+
+.painel h2 {
+    font-size: 15px;
+}
+
+.painel small {
+    font-size: 11px;
+    color: #777;
+}
+
+.painel section {
+    flex: 1;
+    min-width: 0;
+}
+
+#grafico {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+}
+
+.painel aside {
+    width: 300px;
+}
+
+#lista-alertas li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+#lista-alertas p {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 13px;
+}
+
+#lista-alertas span {
+    padding: 4px 10px;
+    font-size: 11px;
+    background-color: #efefef;
+    border-radius: 999px;
+}
+
+.painel aside > a {
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+body.dark #lista-alertas li {
+    border-color: #333;
+}
+
+body.dark #lista-alertas span {
+    background-color: #333;
+}
+
+@media (max-width: 1000px) {
+    .painel {
+        flex-direction: column;
+    }
+
+    .painel aside {
+        width: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .painel section,
+    .painel aside {
+        padding: 16px;
+    }
+
+    #grafico {
+        height: 240px;
+    }
+}

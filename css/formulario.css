@@ -1,0 +1,152 @@
+.caminho {
+    margin-top: 4px;
+    color: #777;
+}
+
+.abas {
+    display: flex;
+    gap: 4px;
+    align-self: flex-start;
+    padding: 4px;
+    background-color: white;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+}
+
+.abas a,
+.abas span {
+    padding: 8px 14px;
+    font-size: 12px;
+    border-radius: 6px;
+}
+
+.abas .ativa {
+    color: white;
+    background-color: black;
+}
+
+.area-form {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.formulario {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 12px;
+    max-width: 900px;
+    padding: 24px;
+}
+
+.formulario h3 {
+    width: 100%;
+    font-size: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: calc(50% - 6px);
+}
+
+.campo.inteiro {
+    width: 100%;
+}
+
+.campo label {
+    font-size: 13px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    font-size: 13px;
+    background-color: white;
+    border: 1px solid #d4d4d4;
+    border-radius: 6px;
+}
+
+.mensagem {
+    width: 100%;
+    min-height: 16px;
+    font-size: 12px;
+    color: #c0392b;
+}
+
+.link-perigo {
+    margin-right: auto;
+    font-size: 12px;
+    color: #4a4a4a;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.historico {
+    width: 300px;
+    padding: 24px;
+}
+
+.historico h3 {
+    font-size: 15px;
+}
+
+.historico ul {
+    margin-top: 12px;
+}
+
+.historico li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.historico li p {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 13px;
+}
+
+.historico small {
+    font-size: 11px;
+    color: #9a9a9a;
+}
+
+.historico span {
+    padding: 4px 10px;
+    font-size: 11px;
+    background-color: #efefef;
+    border-radius: 999px;
+}
+
+body.dark .abas {
+    background-color: #1e1e1e;
+    border-color: #333;
+}
+
+body.dark .abas .ativa {
+    color: #111;
+    background-color: #eee;
+}
+
+body.dark .link-perigo {
+    color: #ccc;
+}
+
+body.dark .historico li {
+    border-color: #333;
+}
+
+body.dark .historico span {
+    background-color: #333;
+}

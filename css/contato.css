@@ -1,0 +1,38 @@
+.centro {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.contato {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 420px;
+}
+
+.contato p {
+    color: #777;
+    line-height: 1.5;
+}
+
+.contato ul {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.contato li::before {
+    content: "✓  ";
+}
+
+.voltar {
+    font-size: 14px;
+    color: #777;
+}
+
+.contato .btn-escuro {
+    text-align: center;
+}

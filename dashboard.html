@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <title>Dashboard - Stoke</title>
+</head>
+<body data-pagina="dashboard">
+
+    <div class="layout">
+        <main class="conteudo">
+
+            <div class="titulo">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Visão geral do estoque</p>
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="caixa">
+                    <p>Itens em estoque</p>
+                    <strong id="total-itens">0</strong>
+                    <small>Soma das quantidades</small>
+                </div>
+
+                <div class="caixa">
+                    <p>Abaixo do mínimo</p>
+                    <strong id="total-baixo">0</strong>
+                    <small>Requer reposição</small>
+                </div>
+
+                <div class="caixa">
+                    <p>Valor em estoque</p>
+                    <strong id="total-valor">R$ 0</strong>
+                    <small>Preço de custo × quantidade</small>
+                </div>
+
+                <div class="caixa">
+                    <p>Fornecedores ativos</p>
+                    <strong id="total-fornecedores">0</strong>
+                    <small>Cadastrados no sistema</small>
+                </div>
+            </div>
+
+            <div class="painel">
+
+                <section class="caixa">
+                    <h2>Itens por categoria</h2>
+                    <small>Quantidade em estoque de cada categoria · Google Charts</small>
+                    <div id="grafico"></div>
+                </section>
+
+                <aside class="caixa">
+                    <h2>Alertas de estoque baixo</h2>
+                    <ul id="lista-alertas"></ul>
+                    <a href="estoque.html?status=Baixo">Ver todos →</a>
+                </aside>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/tema.js"></script>
+    <script src="https://www.gstatic.com/charts/loader.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

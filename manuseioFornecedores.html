@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/formulario.css">
+    <title>Criar/Editar Fornecedor - Stoke</title>
+</head>
+<body data-pagina="fornecedores">
+
+    <div class="layout">
+        <main class="conteudo">
+
+            <div>
+                <h1>Fornecedores</h1>
+                <p class="caminho" id="caminho">Fornecedores / Novo fornecedor</p>
+            </div>
+
+            <div class="abas">
+                <a href="manuseioFornecedores.html" id="aba-criar">+ Criar novo fornecedor</a>
+                <span id="aba-editar">Editar fornecedor</span>
+            </div>
+
+            <form class="formulario caixa" id="formulario">
+
+                <h3>Dados do fornecedor</h3>
+
+                <div class="campo">
+                    <label for="razao">Razão social</label>
+                    <input type="text" id="razao" placeholder="TechSul Distribuidora" required>
+                </div>
+
+                <div class="campo">
+                    <label for="cnpj">CNPJ</label>
+                    <input type="text" id="cnpj" placeholder="12.345.678/0001-90" required>
+                </div>
+
+                <div class="campo">
+                    <label for="contato">Nome do contato</label>
+                    <input type="text" id="contato" placeholder="Marcos Reis">
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="text" id="telefone" placeholder="(47) 3333-1010">
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="vendas@techsul.com">
+                </div>
+
+                <div class="campo">
+                    <label for="status">Status</label>
+                    <select id="status">
+                        <option>Ativo</option>
+                        <option>Inativo</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="cep">CEP</label>
+                    <input type="text" id="cep" placeholder="89201-000" maxlength="9">
+                </div>
+
+                <div class="campo">
+                    <label for="endereco">Endereço</label>
+                    <input type="text" id="endereco" placeholder="Rua das Indústrias, 120">
+                </div>
+
+                <div class="campo">
+                    <label for="cidade">Cidade / UF</label>
+                    <input type="text" id="cidade" placeholder="Joinville / SC">
+                </div>
+
+                <div class="campo inteiro">
+                    <label for="observacoes">Observações</label>
+                    <input type="text" id="observacoes" placeholder="Entrega em até 5 dias úteis, pedido mínimo R$ 300...">
+                </div>
+
+                <p class="mensagem" id="mensagem"></p>
+
+                <button type="button" class="link-perigo" id="excluir">Excluir fornecedor</button>
+                <a href="fornecedores.html" class="btn-claro">Cancelar</a>
+                <input type="submit" class="btn-escuro" value="Salvar alterações">
+
+            </form>
+
+        </main>
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/tema.js"></script>
+    <script src="js/manuseioFornecedores.js"></script>
+</body>
+</html>

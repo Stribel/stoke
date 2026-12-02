@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/formulario.css">
+    <title>Criar/Editar Usuário - Stoke</title>
+</head>
+<body data-pagina="usuarios">
+
+    <div class="layout">
+        <main class="conteudo">
+
+            <div>
+                <h1>Usuários</h1>
+                <p class="caminho" id="caminho">Usuários / Novo funcionário</p>
+            </div>
+
+            <div class="abas">
+                <a href="manuseioUsuario.html" id="aba-criar">+ Criar novo funcionário</a>
+                <span id="aba-editar">Editar funcionário</span>
+            </div>
+
+            <form class="formulario caixa" id="formulario">
+
+                <h3>Dados do funcionário</h3>
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" placeholder="Leonardo Stribel" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="leonardo@stoke.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="cargo">Cargo</label>
+                    <input type="text" id="cargo" placeholder="Almoxarife">
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="text" id="telefone" placeholder="(47) 99999-0000">
+                </div>
+
+                <div class="campo">
+                    <label for="perfil">Perfil de acesso</label>
+                    <select id="perfil">
+                        <option>Administrador</option>
+                        <option>Gestor</option>
+                        <option selected>Operador</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="status">Status</label>
+                    <select id="status">
+                        <option>Ativo</option>
+                        <option>Inativo</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" placeholder="Mínimo de 6 caracteres">
+                </div>
+
+                <div class="campo">
+                    <label for="confirmar-senha">Confirmar senha</label>
+                    <input type="password" id="confirmar-senha">
+                </div>
+
+                <div class="campo inteiro">
+                    <label for="observacoes">Observações</label>
+                    <input type="text" id="observacoes" placeholder="Responsável pelo almoxarifado do turno da manhã...">
+                </div>
+
+                <p class="mensagem" id="mensagem"></p>
+
+                <button type="button" class="link-perigo" id="desativar">Desativar funcionário</button>
+                <a href="usuarios.html" class="btn-claro">Cancelar</a>
+                <input type="submit" class="btn-escuro" value="Salvar alterações">
+
+            </form>
+
+        </main>
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/tema.js"></script>
+    <script src="js/manuseioUsuario.js"></script>
+</body>
+</html>
